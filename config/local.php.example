@@ -1,0 +1,6 @@
+<?php
+declare(strict_types=1);
+
+// Copy this file to config/local.php and set your real values.
+define('TELEGRAM_BOT_TOKEN', 'PUT_YOUR_REAL_BOT_TOKEN_HERE');
+define('CRON_SECRET', 'PUT_A_STRONG_RANDOM_SECRET_HERE');
