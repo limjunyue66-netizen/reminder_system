@@ -1,10 +1,11 @@
 <?php
 declare(strict_types=1);
 
+// Copy this file to config/database.php and fill in your MySQL credentials.
 $host = 'localhost';
-$dbname = 'synergy1_telegram_lim';
-$username = 'synergy1_shaoxi';
-$password = 'p07e&61#5e9^c]Y}';
+$dbname = 'your_database_name';
+$username = 'your_database_user';
+$password = 'your_database_password';
 $charset = 'utf8mb4';
 $dsn = "mysql:host={$host};dbname={$dbname};charset={$charset}";
 

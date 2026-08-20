@@ -1,0 +1,17 @@
+# Local secrets / credentials
+config/local.php
+config/database.php
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Runtime / logs
+logs/*.log
+*.log
+
+# Local capture helpers
+docs/screenshots/.cookie.txt
